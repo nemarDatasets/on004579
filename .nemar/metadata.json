@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Interval Timing Task",
-  "description": "This dataset comprises EEG recordings from 139 subjects (94 individuals with Parkinson's disease and 45 controls) performing an Interval Timing task. EEG data were collected with a 64-channel BrainVision system while participants judged short (3-second) and long (7-second) time intervals following visual cues. The dataset is intended to support research into timing perception and its neural correlates in Parkinson's disease.",
-  "methods_description": "EEG was recorded using a 64-channel BrainVision cap while participants performed an interval timing task. Instructional text ('Short interval' or 'Long interval') was displayed for 1 second, followed by a visual cue (a solid box) indicating the start of the interval, lasting 6 s for 3-s trials and 14 s for 7-s trials. Participants pressed a spacebar when they judged the interval had elapsed, without counting, and a distractor vowel appeared at random intervals.",
+  "description": "EEG dataset from 139 participants, 94 with Parkinson's disease and 45 controls, performing an interval timing task. Participants judged short (3 s) and long (7 s) intervals and pressed a spacebar when they thought the target interval had elapsed, while a distractor vowel appeared at random times. The dataset supports research on midfrontal activity and cognitive dysfunction in Parkinson's disease.",
+  "methods_description": "EEG was recorded with a 64-channel BrainVision cap. Each trial began with instructional text (\"Short interval\" or \"Long interval\") shown for 1 s, then a solid box cue marked the start of the interval. Trials lasted 6 s for 3-s intervals and 14 s for 7-s intervals. Participants pressed the spacebar when they judged the interval to have elapsed, were told not to count, and saw distractor vowels at random intervals.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -24,25 +24,23 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "Time Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
-    },
-    {
       "term": "interval timing"
     },
     {
-      "term": "cognitive task"
+      "term": "time perception"
     },
     {
-      "term": "BrainVision"
+      "term": "cognitive dysfunction"
+    },
+    {
+      "term": "midfrontal activity"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1101/2022.07.26.22278079",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/on004579",
@@ -65,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "25.9 GB (279 files)"
+    "24.11 GB (279 files)"
   ],
   "formats": [
     ".fdt",
